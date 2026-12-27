@@ -1,3 +1,5 @@
+[![GitProof: Cryptographically Sealed](https://gitproof.legendrail.com/badge.svg)](https://gitproof.legendrail.com)
+
 # swift-multiarch
 
 Multi-platform architecture toolchains for [Apple's Swift Language](https://swift.org/) using [Docker](https://www.docker.com/).
